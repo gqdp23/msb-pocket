@@ -1,7 +1,7 @@
 'use strict';
 (async()=>{
  const $=s=>document.getElementById(s);
- const version=14, expected='6cc96a351559af7de40249b9aa7fade3581676b937ee5c28e1162286b7acd380';
+ const version=15, expected='65e59312cf4ef5070584942ef483d49024926cf85bffea683cc68d80c8650355';
  const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
  const ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1;
  if(ios&&!standalone){$('install').hidden=false;$('start').hidden=true;return}
