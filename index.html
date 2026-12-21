@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data:; manifest-src 'self'; worker-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="theme-color" content="#100d0b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Money Sham Bam">
+<title>Money Sham Bam</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icon-180.png">
+<link rel="icon" href="./icon-192.png">
+<style id="welcome">
+*{box-sizing:border-box}body{margin:0;color:#fff8f4;background:radial-gradient(ellipse at 50% -23%,#6b2b0d,transparent 58%),#0e0b0a;font:16px/1.45 system-ui,sans-serif}
+main{width:min(100%,430px);margin:auto;min-height:100dvh;padding:calc(30px + env(safe-area-inset-top)) 23px 42px;display:flex;flex-direction:column;justify-content:center}
+img{border-radius:24%;box-shadow:0 6px 25px #f60a;margin:0 auto 16px}
+h1{font-size:26px;letter-spacing:-.7px;text-align:center;margin:0 0 25px}
+h2{font-size:20px;margin:0}section{border:1px solid #ffffff24;background:#1a1615;border-radius:26px;padding:22px}
+p,li{color:#d8cbc6}ol{padding-left:22px}li{margin:15px 0}li::marker{color:#ff985d}
+button,input{width:100%;font:inherit;border-radius:15px;min-height:48px;color:inherit;display:block}
+input{border:1px solid #ffffff36;background:#080706;padding:12px;font-size:17px}
+input:focus{outline:2px solid #ff9449}button{background:linear-gradient(#fb7b28,#bd3d03);border:1px solid #ff9a54;font-weight:600;margin:15px 0 0;cursor:pointer}
+button:disabled{opacity:.55}button.alt{background:transparent;color:#ffa16c;border:0;margin:5px 0 0}
+small{display:block;color:#cebfba;font-size:14px;margin-top:12px}#msg{color:#ff927f}#msg:empty{display:none}
+[hidden]{display:none!important}
+</style></head>
+<body><main><img src="./icon-192.png" width="70" height="70" alt=""><h1>Money Sham Bam</h1>
+<section id="install" hidden><h2>Установка на iPhone</h2><ol>
+<li>В Safari нажми «Поделиться» и выбери «На экран Домой».</li>
+<li>Если есть переключатель «Открыть как веб-приложение», включи его. Нажми «Добавить».</li>
+<li>Открой новую иконку и введи ключ установки.</li></ol><small>Старую иконку сохрани, пока не сверишь операции и балансы.</small></section>
+<section id="start"><h2 id="heading">Открываем приложение…</h2>
+<form id="activation" hidden autocomplete="off">
+<p>Введи 32 символа из файла ключа. Пробелы можно пропустить. На этом устройстве ключ сохранится.</p>
+<input id="code" type="password" aria-label="Ключ установки" autocapitalize="off" spellcheck="false" autocomplete="off" placeholder="Ключ установки" required maxlength="64">
+<button type="submit">Активировать</button><small>Ключ открывает приложение. Для переноса книги понадобится её резервная копия и пароль от неё.</small>
+</form>
+<p id="msg" role="alert"></p><button id="retry" hidden>Повторить</button>
+</section>
+</main><script src="./boot.js?v=9"></script></body></html>
