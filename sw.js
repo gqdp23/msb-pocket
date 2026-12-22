@@ -1,9 +1,9 @@
 'use strict';
-const shellVersion=19;
+const shellVersion=20;
 const prefix='msb-github:'+self.registration.scope+':';
 const name=prefix+shellVersion;
 const url=path=>new URL(path,self.registration.scope).href;
-const hashes={"./":"5b9c4240d0b8a35b0f89b39cd8866990098f31b3abfd48fa03024550c128f661","./package.bin?v=19":"85ed0e704d45c089e9281d60b384a9942a98206c9a0574fefe20892ed5cf8d18","./boot.js?v=19":"f3dffd6d3c414e987a369c6224cae5ef69c3ec768881624b5c294f88ee2186ed","./manifest.webmanifest":"89c44fb69cc71ff02392304a1eda9628bee913ee907d4cd8096a6ff1503bdd8c","./icon-180.png":"40eed3e33f13a82db86ed7b97dff161d30f17c986f3d5ae1568a60e542bde664","./icon-192.png":"2456d0ddf810de57d884408ca436a303f430e36eec1fc11831f427e3a7b51a7c","./icon-512.png":"6ab03dcb10f27d7dd126d03973587228bc89b9f55053984261dc690eb480fae4"};
+const hashes={"./":"0ac78cfcd2df6389ecb7b5e07387c298137a5b26cd9c55f70396cf867888d8c9","./package.bin?v=20":"83d3244c1dc8f269bfbefa701e0962942cf7dbcb5f34c596c191e6096c4cbd93","./boot.js?v=20":"84bff4fadd23a8bee161d35a793a6106421cbeb5021c63b28492b2b08fbd2870","./manifest.webmanifest":"89c44fb69cc71ff02392304a1eda9628bee913ee907d4cd8096a6ff1503bdd8c","./icon-180.png":"40eed3e33f13a82db86ed7b97dff161d30f17c986f3d5ae1568a60e542bde664","./icon-192.png":"2456d0ddf810de57d884408ca436a303f430e36eec1fc11831f427e3a7b51a7c","./icon-512.png":"6ab03dcb10f27d7dd126d03973587228bc89b9f55053984261dc690eb480fae4"};
 const assets=Object.keys(hashes);
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  if(new URL(self.registration.scope).pathname==='/')throw Error('Use a project subdirectory');
